@@ -1,0 +1,7 @@
+datasets
+transformers
+evaluate
+sacrebleu
+accelerate
+bitsandbytes
+gradio
